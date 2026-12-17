@@ -427,6 +427,54 @@
             <footer class="site-footer">
                 
 
+                <div style="display: flex; flex-direction: column; align-items: flex-start; width: fit-content; max-width: 100%; margin: 0 auto;">
+                <div class="math-footer" style="margin-bottom: 1rem; overflow-x: auto; font-size: 0.85em;">
+                    \[
+                    \varphi(x_0)=
+                    \sup_{x_1\in\mathbb{R}}
+                    \inf_{x_2\in\mathbb{R}}
+                    \sup_{m\in\mathbb{N}}
+                    \inf_{\substack{
+                    a,b,n_0,n_1,\ldots\\
+                    \ldots,n_{4+6^{a+b}}\in\mathbb{N}
+                    }}
+                    \left[\begin{aligned}
+                    &\phantom{{}+{}}(n_0-m-2)^2\\
+                    &{}+\textstyle\sum_{i=0}^{2}(n_1x_i^2-n_{2+i})^2\\
+                    &{}+\textstyle\sum_{i,j=0}^{a+b}(n_{4+2^i3^j}-n_i^{n_j})^2\\
+                    &{}+(n_a-n_b)^2+(x_0-2^a3^b)^2
+                    \end{aligned}\right]
+                    \]
+                </div>
+
+                <div class="math-footer" style="margin-bottom: 1rem; overflow-x: auto; font-size: 0.85em;">
+                    \[
+                    \psi(x)=
+                    \sup_{y\in\mathbb{R}}
+                    \inf_{z\in\mathbb{R}}
+                    \sup_{\substack{
+                    a,b,c,d,e,\\
+                    f,g,h\in\mathbb{N}
+                    }}
+                    \inf_{\substack{
+                    i,j,k,l,\\
+                    m,n,o,p,\\
+                    q,r,s,t,\\
+                    u,v,w\in\mathbb{N}
+                    }}
+                    \left[\begin{aligned}
+                    &\phantom{{}+{}}(i+j+n-e-f)^2+(k+o-gi)^2+(l+p-gj)^2\\
+                    &{}+(m+q-g(1+i+(i+j)^2))^2+(k+r(1+gi)-h)^2\\
+                    &{}+(l+s(1+gj)-h)^2+(m+t(1+m+q)-h)^2\\
+                    &{}+(d+v-w(dz^2-c)^2)^2\\
+                    &{}+(1+u-(1+a+k(b+k(c+k(d+k)))+l-m)^2)^2\\
+                    &\phantom{{}+{}}(1+u+(n+(i-e)^2-1)(k-l)^2)^2\\
+                    &\phantom{{}+{}}(1-(x-e-(e+f)^2)^2-(dx-a)^2-(dy-b)^2-(dz^2-c)^2)
+                    \end{aligned}\right]
+                    \]
+                </div>
+                </div>
+
                 <p class="powered-by">
                     <!-- &copy; 2019 &middot; --> 
 
@@ -548,6 +596,15 @@
 
         
         
+
+        <script>
+            window.MathJax = {
+                tex: {
+                    displayMath: [['\\[', '\\]'], ['$$', '$$']]
+                }
+            };
+        </script>
+        <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
     </body>
 </html>
