@@ -1,0 +1,10 @@
+# robots.txt for James E. Hanson's website
+# Requests that automated crawlers do not scrape this site.
+# robots.txt is advisory: compliant bots follow it; others may ignore it.
+
+User-agent: *
+Disallow: /
+
+# Google AdsBot does not honor the wildcard group unless named explicitly.
+User-agent: AdsBot-Google
+Disallow: /
