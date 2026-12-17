@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slop notes | James E. Hanson</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/slop/vendor/katex/katex.min.css">
+  <style>
+    body {
+      margin: 0;
+      background: #101114;
+      color: #f1f3f5;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+
+    h1 {
+      color: #ffffff;
+    }
+
+    h2,
+    h3 {
+      color: #e6e9ed;
+    }
+
+    a {
+      color: #8ab4ff;
+    }
+
+    a:hover,
+    a:focus {
+      color: #c7dbff;
+    }
+
+    .blurb {
+      margin: 0.25rem 0 0.25rem 1.5rem;
+      color: #c9ced6;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🤖 Slop notes 🤖</h1>
+    <p>I have not read these notes. I intend to turn some of them into real, hand-written papers, at which point I will likely remove or modify the original note.</p>
+    <p>The short blurbs on this page are written by me. Essentially all text in the pdfs were written by bots.</p>
+    <h2>Continuous logic</h2>
+    <ul>
+      <li>
+        <a href="/slop/continuous-logic/semilattices-of-definable-sets-in-superstable-continuous-theories.pdf">Type spaces, semilattices of definable sets, and superstability</a> (19 pages)<br>
+        <div class="blurb">Every semilattice is the semilattice of definable sets in a superstable continuous theory. Exact characterization of $S_1(T)$ for $\omega$-stable $T$. Example of a countable type space that is not the type space of any superstable theory.</div>
+      </li>
+      <li>
+        <a href="/slop/continuous-logic/MTL-no-abstraction-inconsistent.pdf">Inconsistency of fuzzy naïve set theory</a> (4 pages)
+        <div class="blurb">Naïve comprehension without abstraction terms is inconsistent in MTL.</div>
+      </li>
+    </ul>
+    <h2>Neostability theory</h2>
+    <ul>
+      <li>
+        <a href="/slop/neostability-theory/canonical-and-reliable-coheirs.pdf">Canonical and reliable coheirs</a> (5 pages)
+        <div class="blurb">Every reliable coheir is canonical, but not every canonical coheir is reliable.</div>
+      </li>
+      <li>
+        Tree properties
+        <ol>
+          <li>
+            <a href="/slop/neostability-theory/treelessness-and-c-lessness.pdf">Treelessness and C-lessness</a> (24 pages)
+            <div class="blurb">Treelessness and C-lessness are equivalent.</div>
+          </li>
+          <li>
+            <a href="/slop/neostability-theory/separating-tree-properties-in-omega-categorical-theories.pdf">Separating tree properties in ω-categorical theories</a> (32 pages)
+            <div class="blurb">Examples separating NBTP from New Kim's Lemma (and therefore from NCTP) and NCTP from NATP, among other examples.</div>
+          </li>
+          <li>
+            <a href="/slop/neostability-theory/generic-local-character-for-kim-dividing.pdf">Generic local character for Kim-dividing</a> (14 pages)
+            <div class="blurb">Various loose ends from <em>A combinatorial characterization of Kim's lemma for pairs of bi-invariant types</em>.</div>
+          </li>
+          <li>
+            <a href="/slop/neostability-theory/from-tp2-to-atp-under-bounded-2-splitting-and-treelessness.pdf">From TP₂ to ATP under bounded 2-splitting and treelessness</a> (16 pages)
+            <div class="blurb">NATP, NBTP, NCTP, $\mathrm{NPM}^{(2)}$ and related notions are equivalent to $\mathrm{NTP}_2$ under the assumption of either bounded 2-splitting or treelessness. Consequently, $\mathrm{NSOP}_1$ theories with bounded 2-splitting are simple.</div>
+          </li>
+          <li>
+            <a href="/slop/neostability-theory/results-around-natp-nbtp-and-nctp.pdf">Results around NATP, NBTP, and NCTP</a> (43 pages)
+            <div class="blurb">More loose ends from <em>A combinatorial characterization of Kim's lemma for pairs of bi-invariant types</em>. Significantly simplified (but still messy) zoo of properties.</div>
+          </li>
+        </ol>
+      </li>
+    </ul>
+  </main>
+  <script src="/slop/vendor/katex/katex.min.js"></script>
+  <script src="/slop/vendor/katex/contrib/auto-render.min.js"></script>
+  <script>
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  </script>
+</body>
+</html>
